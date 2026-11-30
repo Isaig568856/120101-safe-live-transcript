@@ -1,0 +1,18 @@
+[
+  {
+    "id": "first-reader",
+    "stream": "compute-1",
+    "policy": "p1",
+    "subscription": "view-read"
+  },
+  {
+    "id": "source-audit",
+    "stream": "compute-1",
+    "role": "case-7-reviewer"
+  },
+  {
+    "id": "detached",
+    "stream": "compute-2",
+    "action": "resume after interruption"
+  }
+]

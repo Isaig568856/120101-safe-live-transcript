@@ -1,0 +1,27 @@
+[
+  {
+    "id": "p1",
+    "prefixes": [
+      "TOKEN{"
+    ],
+    "terminator": "}",
+    "max_value_ascii_bytes": 32,
+    "placeholder": "[遮蔽]",
+    "overflow": "不公开该标签起至下一闭合符的区间"
+  },
+  {
+    "id": "p2",
+    "prefixes": [
+      "TOKEN{",
+      "SUBJECT{"
+    ],
+    "terminator": "}",
+    "max_value_ascii_bytes": 32,
+    "effective": 9
+  },
+  {
+    "id": "access",
+    "public": "project-viewer",
+    "forensic": "case-7-reviewer"
+  }
+]

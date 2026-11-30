@@ -1,0 +1,37 @@
+[
+  {
+    "id": "first",
+    "stream": "compute-1",
+    "offset": 0,
+    "utf8": "准备就绪 ",
+    "next_label": "TOKEN{"
+  },
+  {
+    "id": "second",
+    "stream": "compute-1",
+    "continue_with": [
+      "TOKEN{sa",
+      "mple-demo}",
+      " 继续"
+    ]
+  },
+  {
+    "id": "drop",
+    "stream": "compute-1",
+    "dropped_part": 2
+  },
+  {
+    "id": "long",
+    "stream": "compute-2",
+    "ordinary_run_bytes": 4096,
+    "has_newline": false
+  },
+  {
+    "id": "split-unicode",
+    "hex_chunks": [
+      "e7a094e7",
+      "a9b6"
+    ],
+    "label": "研究"
+  }
+]
